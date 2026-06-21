@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "step2stl"
+version = "0.1.0"
+description = "Convert STEP (.step/.stp) CAD files to STL meshes using the OpenCASCADE kernel."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Asray Gopa" }]
+keywords = ["step", "stl", "cad", "mesh", "opencascade", "converter", "3d-printing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+dependencies = [
+    # Provides the `OCP` module: Python bindings for the OpenCASCADE kernel.
+    "cadquery-ocp>=7.7,<7.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/asrayg/step2stl"
+Issues = "https://github.com/asrayg/step2stl/issues"
+
+[project.scripts]
+step2stl = "step2stl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["step2stl*"]

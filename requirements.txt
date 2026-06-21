@@ -1,0 +1,3 @@
+# Runtime dependency. Provides the `OCP` module (OpenCASCADE bindings) used to
+# read STEP B-rep geometry and tessellate it into STL triangle meshes.
+cadquery-ocp>=7.7,<7.9
